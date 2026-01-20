@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: testing
+
+server:
+  port: 7777
+  allowed-hosts:
+    - localhost

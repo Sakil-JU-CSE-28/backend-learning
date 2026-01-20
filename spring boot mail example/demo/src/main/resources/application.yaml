@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: MailServerExample
+
+#  mail:
+#    host: smtp.gmail.com
+#    port: 587
+#    username: sakil390.28@gmail.com
+#    password: lven czob ctbi yoru
+#    properties:
+#      mail.smtp.auth: true
+#      mail.smtp.starttls.enable: true

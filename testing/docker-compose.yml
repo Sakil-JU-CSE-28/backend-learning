@@ -1,0 +1,24 @@
+version: "3"
+
+services:
+  app1:
+    image: myapplication
+    ports:
+      - "7777:7777"
+
+  app2:
+    image: myapplication
+    ports:
+      - "7778:7777"
+
+  app3:
+    image: myapplication
+    ports:
+      - "7779:7777"
+
+  nginx:
+    image: nginx
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf

@@ -1,0 +1,4 @@
+com/example/rest/ToDoConfig.class
+com/example/service/ToDoService.class
+com/example/rest/ToDoRest.class
+com/example/entity/ToDo.class
